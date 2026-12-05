@@ -8,4 +8,3 @@ class MovieBase(BaseModel):
 
 class Movie(MovieBase):
     id: int
-
